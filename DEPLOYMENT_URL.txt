@@ -1,0 +1,9 @@
+Your Vercel Deployment URLs:
+1. https://nutriscan-ai-3vhgu0jm6-juns-projects-323a86a2.vercel.app
+2. https://nutriscan-ai-dr6dl62yf-juns-projects-323a86a2.vercel.app
+
+Latest deployment: https://nutriscan-ai-dr6dl62yf-juns-projects-323a86a2.vercel.app
+
+IMPORTANT: You need to add GEMINI_API_KEY to your Vercel project settings!
+Go to: https://vercel.com/juns-projects-323a86a2/nutriscan-ai-app/settings/environment-variables
+Add: Name=GEMINI_API_KEY, Value=AIzaSyAeeuBM6gFea5A8lO3t6-MvLJEWnsOvJnA

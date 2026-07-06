@@ -1,0 +1,21 @@
+{
+  "services": [
+    {
+      "name": "nutriscan-api",
+      "source": {
+        "type": "local"
+      },
+      "build": {
+        "cmd": "npm run build"
+      },
+      "deploy": {
+        "cmd": "node dist/server.cjs",
+        "workdir": "."
+      },
+      "env": {
+        "GEMINI_API_KEY": "AIzaSyAeeuBM6gFea5A8lO3t6-MvLJEWnsOvJnA",
+        "NODE_ENV": "production"
+      }
+    }
+  ]
+}
